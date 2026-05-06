@@ -1,0 +1,13 @@
+source,target,distance_m,cable_type,terrain_difficulty
+Start_Line,Forest_CP1,1200,fiber_optic,moderate
+Start_Line,Medical_Tent,800,fiber_optic,easy
+Start_Line,Finish_Line,3500,fiber_optic,easy
+Forest_CP1,Summit_CP2,950,repeater_link,hard
+Forest_CP1,Medical_Tent,1100,fiber_optic,moderate
+Forest_CP1,Finish_Line,2800,fiber_optic,moderate
+Summit_CP2,Medical_Tent,1400,repeater_link,hard
+Summit_CP2,Media_Center,1750,repeater_link,hard
+Summit_CP2,Finish_Line,2100,repeater_link,hard
+Medical_Tent,Finish_Line,1600,fiber_optic,easy
+Medical_Tent,Media_Center,900,fiber_optic,easy
+Finish_Line,Media_Center,400,fiber_optic,easy

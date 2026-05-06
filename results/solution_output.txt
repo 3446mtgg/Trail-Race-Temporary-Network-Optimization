@@ -1,0 +1,32 @@
+============================================================
+  TRAIL RACE NETWORK OPTIMIZATION — SOLUTION OUTPUT
+============================================================
+
+PROBLEM TYPE : Minimum Spanning Tree (MST)
+ALGORITHM    : Kruskal's Algorithm (via NetworkX)
+
+Total nodes (locations) : 6
+MST edges selected      : 5
+Total MST distance      : 4,150 m (4.15 km)
+Full graph distance     : 18,500 m (18.50 km)
+Distance / cost saved   : 14,350 m (14.35 km) — 77.6% reduction
+
+SELECTED LINKS (MST EDGES):
+------------------------------------------------------------
+  Finish_Line          ↔ Media_Center            400 m  [fiber_optic] terrain: easy
+  Start_Line           ↔ Medical_Tent            800 m  [fiber_optic] terrain: easy
+  Medical_Tent         ↔ Media_Center            900 m  [fiber_optic] terrain: easy
+  Forest_CP1           ↔ Summit_CP2              950 m  [repeater_link] terrain: hard
+  Forest_CP1           ↔ Medical_Tent           1100 m  [fiber_optic] terrain: moderate
+
+MANAGERIAL INTERPRETATION:
+------------------------------------------------------------
+The MST solution identifies the minimum-cost set of cable/repeater
+links that keeps all six race locations fully connected. Deploying
+only 5 links instead of all 12 candidates reduces
+total infrastructure by 14,350 m (77.6%), cutting equipment,
+installation time, and post-event teardown costs—while guaranteeing
+uninterrupted IoT sensor data, chip timing, and emergency signals
+across the entire mountain course.
+
+============================================================
